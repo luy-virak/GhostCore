@@ -1,0 +1,40 @@
+# Build & packaging outputs
+/build/
+/dist/
+/out/
+/vcpkg_installed/
+/web_ui/node_modules/
+/web_ui/dist/
+
+# CMake & Visual Studio artifacts
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+CTestTestfile.cmake
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.zip
+.vs/
+
+# Secrets, local config, models & logs
+config.json
+*.env
+.env*
+*.bin
+*.log
+
+# Editor / OS
+.vscode/*.log
+.DS_Store
+Thumbs.db
+imgui.ini

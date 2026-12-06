@@ -1,0 +1,21 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "ghostcore",
+  "version-semver": "0.1.0",
+  "description": "GhostCore native C++20 floating AI HUD",
+  "dependencies": [
+    {
+      "name": "imgui",
+      "features": [
+        "dx11-binding",
+        "win32-binding"
+      ]
+    },
+    "curl",
+    "nlohmann-json",
+    "stb",
+    "catch2",
+    "webview2-sdk",
+    "wil"
+  ]
+}

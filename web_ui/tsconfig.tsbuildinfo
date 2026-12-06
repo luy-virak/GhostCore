@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/bridge.ts","./src/main.tsx","./src/components/agentview.tsx","./src/components/helpview.tsx","./src/components/markdowncard.tsx","./src/components/settingsview.tsx","./src/components/webworkspaceview.tsx"],"version":"5.9.3"}
